@@ -1,5 +1,5 @@
 # Fine-Particulate-Matter-PM2.5-Concentration-Forecasting-Dashboard
-Currently refactoring the preprocessing pipeline to integrate chronological splitting and hybrid gap-length imputation ahead of Streamlit deployment.
+In-progress!
 
 # Fine Particulate Matter (PM2.5) Concentration Forecasting Dashboard
 
